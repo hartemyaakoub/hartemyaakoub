@@ -46,7 +46,7 @@
 | **[liqaa-js](https://github.com/hartemyaakoub/liqaa-js)** · **[liqaa-php](https://github.com/hartemyaakoub/liqaa-php)** · **[liqaa-python](https://github.com/hartemyaakoub/liqaa-python)** · **[liqaa-go](https://github.com/hartemyaakoub/liqaa-go)** | SDKs | Official LIQAA SDKs across 4 languages |
 | **[liqaa-cli](https://github.com/hartemyaakoub/liqaa-cli)** · **[liqaa-vscode](https://github.com/hartemyaakoub/liqaa-vscode)** | Devtools | CLI + VSCode extension for LIQAA |
 
-→ **30 maintained repositories** under [@hartemyaakoub](https://github.com/hartemyaakoub?tab=repositories), plus 17 archived read-only. AGPL-3.0 where it matters.
+→ **33 maintained repositories** under [@hartemyaakoub](https://github.com/hartemyaakoub?tab=repositories), plus 16 archived read-only. AGPL-3.0 where it matters.
 
 ---
 
@@ -57,8 +57,8 @@
 
 **[Algeria Certify](https://www.algeriacertify.com/)** 🛡️
 National digital certification platform.
-**4,300+** tamper-proof certificates issued
-**1,700+** students certified
+**4,700+** tamper-proof certificates issued
+**2,100+** certificate holders
 QR-verifiable · public 24/7 verification
 
 </td><td width="50%">
@@ -88,7 +88,7 @@ Production B2B SaaS
 </td></tr><tr><td>
 
 **[TKAWEN Catalogue](https://catalogue.tkawen.com/)** 📚
-74 certified training programs
+74 training programs
 **222** program pages in 3 languages
 **375+** indexed URLs
 
@@ -122,14 +122,8 @@ The marketing engine for every platform
 
 <div align="center">
 
-[![Hartem's GitHub stats](https://github-readme-stats.vercel.app/api?username=hartemyaakoub&show_icons=true&theme=dark&hide_border=true&bg_color=0a0908&title_color=c2a35a&icon_color=c2a35a&text_color=fafaf7&include_all_commits=true&count_private=true)](https://github.com/hartemyaakoub)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hartemyaakoub&layout=compact&theme=dark&hide_border=true&bg_color=0a0908&title_color=c2a35a&text_color=fafaf7&langs_count=8)](https://github.com/hartemyaakoub)
 
 [![GitHub streak](https://streak-stats.demolab.com/?user=hartemyaakoub&theme=dark&hide_border=true&background=0a0908&stroke=c2a35a&ring=c2a35a&fire=dec38c&currStreakLabel=c2a35a&dates=a99f8d&sideLabels=a99f8d&currStreakNum=fafaf7&sideNums=fafaf7)](https://github.com/hartemyaakoub)
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=hartemyaakoub&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10)](https://github.com/hartemyaakoub)
-
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=hartemyaakoub&bg_color=0a0908&color=fafaf7&line=c2a35a&point=dec38c&area=true&hide_border=true)](https://github.com/hartemyaakoub)
 
 </div>
 
