@@ -66,7 +66,7 @@ QR-verifiable · public 24/7 verification
 **[LIQAA](https://liqaa.io/)** 🎥
 Professional video infrastructure.
 SDKs in **JS · PHP · Python · Go**
-**99.4%** measured — [890 probes, 75 days, receipts in git](https://hartemyaakoub.github.io/mystoq-status/)
+**99.65%** measured — [1,982 probe runs · 21,802 checks · 192 days, receipts in git](https://hartemyaakoub.github.io/mystoq-status/)
 End-to-end encrypted · webhook signing
 
 </td></tr><tr><td>
@@ -133,7 +133,7 @@ The marketing engine for every platform
 
 - 🇰🇷 **ASEP Cohort 3** — Algerian Startup Expedition Program · South Korea, October 2024 · POSTECH · Seoul AI Hub · COEX · Startup Park Incheon
 - 🏆 **Top 20 Innovative Projects in Algeria** — March 2024 (national ranking)
-- 🏅 **Label Startup** n° 0108242769 + **Label Projet Innovant** n° 13122331145 — Ministry of Knowledge Economy, Startups & Micro-enterprises
+- 🏅 **Label Startup** n° 0108242769 (2024) + **Label Projet Innovant** n° 13032522059 — *Algeria Certification & Verification Portal* (2025–2027) — national labelling committee · startup.dz
 - 🎓 **First national academic spin-off cohort** at Université Badji Mokhtar — Annaba · matricule **UBMA-STARTUP-2023-00062**
 - 📜 Founded under **arrêté ministériel n° 1275/2023** (MESRS) + **décret exécutif n° 20-254**
 - 📺 National TV — **Channel 6 «Salam Chab»** · ENTV · Echorouk
